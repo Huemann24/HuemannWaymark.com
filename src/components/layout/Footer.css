@@ -1,0 +1,107 @@
+.site-footer {
+  position: relative;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-muted-solid);
+  padding: var(--space-12) 0 var(--space-8);
+  margin-top: auto;
+}
+
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--whibe-mesh-brand);
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .site-footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: var(--space-10);
+  }
+}
+
+.site-footer__brand {
+  margin: 0 0 var(--space-3);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--whibe-mesh-deep);
+}
+
+.site-footer__desc {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  max-width: 28rem;
+}
+
+.site-footer__heading {
+  margin: 0 0 var(--space-4);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--whibe-mesh-deep);
+}
+
+.site-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.site-footer__links a {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.site-footer__links a:hover {
+  color: var(--whibe-mesh-deep);
+}
+
+.site-footer__email {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--whibe-mesh-deep);
+  word-break: break-word;
+}
+
+.site-footer__email:hover {
+  color: var(--whibe-mesh-shade);
+}
+
+.site-footer__phone {
+  margin: var(--space-2) 0 0;
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--whibe-mesh-deep);
+}
+
+.site-footer__phone:hover {
+  color: var(--whibe-mesh-shade);
+}
+
+.site-footer__bottom {
+  margin-top: var(--space-10);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.875rem;
+  color: var(--color-text-subtle);
+}
+
+.site-footer__bottom p {
+  margin: 0;
+  color: var(--color-text-subtle);
+}

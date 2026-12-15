@@ -1,0 +1,66 @@
+:root {
+  /* Whibe brand stops */
+  --whibe-mesh-cyan: #00c1c1;
+  --whibe-mesh-teal: #00b7c1;
+  --whibe-mesh-brand: #00acc1;
+  --whibe-mesh-deep: #006f9e;
+  --whibe-mesh-shade: #00648f;
+
+  --whibe-foam: #e8f6f8;
+  --whibe-foam-bright: #f4fbfc;
+
+  /* Single brand linear — headings & thin accents only */
+  --whibe-mesh-linear: linear-gradient(
+    160deg,
+    var(--whibe-mesh-cyan) 13%,
+    var(--whibe-mesh-teal) 25%,
+    var(--whibe-mesh-brand) 49%,
+    var(--whibe-mesh-deep) 100%
+  );
+
+  --color-bg: #ffffff;
+  --color-bg-page: #fafefe;
+  --color-bg-muted-solid: #f3f9fa;
+  --color-bg-elevated: #ffffff;
+  --color-border: #dbe8eb;
+  --color-border-strong: #c5dce2;
+  --color-text: #0c1222;
+  --color-text-muted: #334155;
+  --color-text-subtle: #5b6478;
+  --color-accent: var(--whibe-mesh-brand);
+  --color-accent-hover: var(--whibe-mesh-deep);
+  --color-focus: var(--whibe-mesh-brand);
+
+  --font-sans:
+    'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', var(--font-sans);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 14px 36px rgba(15, 23, 42, 0.1);
+  --shadow-card: 0 2px 12px rgba(0, 111, 158, 0.08);
+
+  --header-height: 4.25rem;
+  --container-max: 76rem;
+  --content-max: 44rem;
+  --transition-fast: 160ms ease;
+  --transition-medium: 240ms ease;
+}

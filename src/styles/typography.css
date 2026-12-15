@@ -1,0 +1,80 @@
+/* Plus Jakarta Sans — primary UI & headline family */
+
+body {
+  font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.btn,
+.site-header__name,
+.site-header__link,
+.site-footer__brand,
+.contact-list__label,
+.section__eyebrow,
+.hero__panel-title {
+  font-family: var(--font-display);
+}
+
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+h3 {
+  font-weight: 600;
+}
+
+.hero__lead {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.hero__headline-tagline {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.section__header > p:not(.section__eyebrow) {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+
+.card p,
+.pillar-card p {
+  font-size: 0.9875rem;
+  line-height: 1.7;
+}
+
+.btn {
+  letter-spacing: 0.02em;
+}
+
+.prose p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 1.0625rem;
+  }
+
+  .hero__lead {
+    font-size: 1.25rem;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 4.8vw, 3.5rem);
+  }
+}
